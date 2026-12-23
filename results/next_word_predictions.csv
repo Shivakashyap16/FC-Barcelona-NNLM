@@ -1,0 +1,42 @@
+group,prompt,tokens,unknown_words,top1,p1,top2,p2,top3,p3,top4,p4,top5,p5
+original,fc barcelona will,fc barcelona will,,be,0.4249,have,0.087,also,0.0475,a,0.0099,yamal,0.0098
+original,barça won the,barca won the,,league,0.1101,first,0.0336,international,0.0198,copa,0.0169,players,0.0148
+original,hansi flick said,hansi flick said,,in,0.0457,to,0.0298,player,0.0174,season,0.0143,league,0.013
+original,laliga match against,laliga match against,,villarreal,0.343,a,0.1073,the,0.0536,real,0.0184,an,0.0118
+original,lamine yamal scored,lamine yamal scored,,a,0.3254,the,0.1727,their,0.0327,his,0.0255,barca,0.0222
+original,the blaugranes returned to,the blaugranes returned to,,the,0.2023,barcelona,0.0626,be,0.05,play,0.0271,a,0.0218
+original,raphinha extended his,raphinha extended his,extended,new,0.026,team,0.0189,players,0.0122,debut,0.0114,season,0.0114
+original,the team trained at,the team trained at,,the,0.6275,spotify,0.0325,la,0.0243,barcelona,0.0224,a,0.0148
+original,barcelona will face,barcelona will face,,the,0.0865,their,0.0494,one,0.0102,villarreal,0.0086,part,0.0076
+original,the catalans are,the catalans are,catalans,also,0.0372,season,0.0318,were,0.0305,was,0.0291,to,0.029
+player name,lionel messi,lionel messi,lionel,",",0.3932,to,0.0837,and,0.0753,is,0.0494,was,0.0286
+player name,luis suarez,luis suarez,,",",0.1138,and,0.0845,in,0.0782,is,0.0696,to,0.0327
+player name,neymar,neymar,neymar,",",0.5468,and,0.0527,to,0.0312,is,0.0159,3-00pm,0.013
+player name,andres iniesta,andres iniesta,andres,was,0.1675,",",0.1568,is,0.1062,to,0.0919,also,0.039
+player name,sergio busquets,sergio busquets,,",",0.5418,and,0.0886,to,0.0452,in,0.028,is,0.0223
+player name,xavi,xavi,,",",0.216,and,0.0413,was,0.0332,also,0.0261,is,0.0255
+player name,carles puyol,carles puyol,,",",0.3206,to,0.0545,is,0.0519,and,0.0405,also,0.037
+player name,jordi alba,jordi alba,,",",0.0609,also,0.0374,is,0.0317,the,0.0239,was,0.0231
+player name,gerard pique,gerard pique,,is,0.0502,",",0.0452,was,0.0411,and,0.0379,were,0.0231
+player name,pedri,pedri,,",",0.2371,was,0.1088,also,0.0678,is,0.0465,and,0.0381
+player name,johan cruyff,johan cruyff,,and,0.0457,the,0.0351,for,0.0286,",",0.0274,is,0.0271
+player name,diego maradona,diego maradona,,",",0.0355,also,0.032,is,0.0262,was,0.0215,were,0.0155
+player name,patrick kluivert,patrick kluivert,"patrick, kluivert",",",0.4889,to,0.0604,and,0.0481,is,0.0217,.,0.0212
+player name,david villa,david villa,,",",0.0635,is,0.0399,also,0.0266,a,0.0257,was,0.0205
+player name,ronaldinho,ronaldinho,,",",0.3018,and,0.0655,to,0.0562,also,0.0369,was,0.03
+player sentence,lionel messi scored,lionel messi scored,lionel,a,0.3608,the,0.1122,his,0.0357,an,0.024,him,0.016
+player sentence,messi joined barcelona,messi joined barcelona,,in,0.2451,",",0.1338,to,0.0784,.,0.0594,and,0.0275
+player sentence,luis suarez scored,luis suarez scored,,a,0.1615,the,0.064,in,0.0589,for,0.0369,barca,0.0307
+player sentence,neymar left barcelona,neymar left barcelona,neymar,in,0.262,",",0.2387,to,0.0897,.,0.0691,and,0.0382
+player sentence,andres iniesta played,andres iniesta played,andres,a,0.1819,his,0.0608,the,0.0523,an,0.023,him,0.0222
+player sentence,sergio busquets controlled,sergio busquets controlled,controlled,.,0.2987,",",0.2006,and,0.0493,to,0.0415,a,0.0268
+player sentence,xavi was known for,xavi was known for,,the,0.2682,barca,0.0815,a,0.0613,fc,0.0367,his,0.0291
+player sentence,carles puyol was,carles puyol was,,the,0.3214,a,0.1124,an,0.0213,his,0.0199,also,0.0165
+player sentence,jordi alba crossed,jordi alba crossed,crossed,",",0.2385,.,0.1186,to,0.0725,and,0.0567,a,0.0299
+player sentence,gerard pique defended,gerard pique defended,defended,",",0.261,.,0.2192,and,0.1068,a,0.028,from,0.0244
+player sentence,pedri joined barcelona,pedri joined barcelona,,in,0.2749,",",0.1367,to,0.1182,.,0.0381,and,0.0266
+player sentence,johan cruyff changed,johan cruyff changed,,",",0.0975,.,0.0712,in,0.0705,and,0.0396,for,0.0204
+player sentence,diego maradona played,diego maradona played,,a,0.0643,the,0.057,in,0.0514,for,0.0449,at,0.0404
+player sentence,patrick kluivert scored,patrick kluivert scored,"patrick, kluivert",a,0.2784,the,0.0458,his,0.0265,to,0.0156,him,0.0127
+player sentence,david villa scored,david villa scored,,a,0.2397,the,0.1147,his,0.0336,for,0.0214,their,0.0213
+player sentence,ronaldinho joined barcelona,ronaldinho joined barcelona,,in,0.283,",",0.1164,to,0.1047,.,0.0408,and,0.0217

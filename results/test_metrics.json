@@ -1,0 +1,30 @@
+{
+  "selected_experiment": "Best-so-far with batch 32",
+  "test_samples": 1919,
+  "test_loss": 4.6075410226932085,
+  "test_perplexity": 100.23736493608016,
+  "top1_accuracy": 0.21938509640437728,
+  "top3_accuracy": 0.3600833767587285,
+  "top5_accuracy": 0.4252214695153726,
+  "unigram_baseline_perplexity": 234.83402116071053,
+  "majority_word_top1_accuracy": 0.09067222511724857,
+  "best_hyperparameters": {
+    "context_size": 3,
+    "emb_dim": 50,
+    "hidden": 64,
+    "lr": 0.05,
+    "epochs": 30,
+    "batch_size": 32,
+    "momentum": 0.9,
+    "clip": 5.0,
+    "weight_decay": 0.0,
+    "activation": "tanh",
+    "patience": 10,
+    "min_epochs": 30,
+    "seed": 42
+  },
+  "total_parameters": 173424,
+  "vocab_size": 1424,
+  "best_epoch": 6,
+  "training_time_s": 42.923107624053955
+}

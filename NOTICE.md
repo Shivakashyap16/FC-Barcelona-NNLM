@@ -1,0 +1,1 @@
+The MIT license in this repository applies to the original project code and documentation only. It does not grant rights to FC Barcelona trademarks, third-party website content, Wikipedia content, or other third-party material. Refer to each source's own terms and license.

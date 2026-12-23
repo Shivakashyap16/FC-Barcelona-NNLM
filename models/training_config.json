@@ -1,0 +1,26 @@
+{
+  "selected_experiment": "Best-so-far with batch 32",
+  "selection_rule": "lowest validation perplexity among comparable runs",
+  "hyperparameters": {
+    "context_size": 3,
+    "emb_dim": 50,
+    "hidden": 64,
+    "lr": 0.05,
+    "epochs": 30,
+    "batch_size": 32,
+    "momentum": 0.9,
+    "clip": 5.0,
+    "weight_decay": 0.0,
+    "activation": "tanh",
+    "patience": 10,
+    "min_epochs": 30,
+    "seed": 42
+  },
+  "min_count": 2,
+  "vocab_size": 1424,
+  "best_epoch": 6,
+  "parameters": 173424,
+  "validation_perplexity": 110.95844556437551,
+  "test_perplexity": 100.23736493608016,
+  "train_time_s": 42.923107624053955
+}

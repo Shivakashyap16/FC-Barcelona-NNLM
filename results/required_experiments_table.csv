@@ -1,0 +1,8 @@
+Experiment,Context,Embedding,Hidden,LR,Epochs (max),Best epoch,Val ppl,Test ppl,Train loss,Val loss,Time (s),Params
+Baseline,3,50,64,0.01,30,30,123.68,114.76,4.416,4.818,38,173424
+Larger context,5,50,64,0.01,30,30,124.61,116.4,4.361,4.825,41,179824
+Larger embeddings,3,100,64,0.01,30,30,121.32,115.11,4.336,4.798,42,254224
+Larger hidden layer,3,50,128,0.01,30,30,118.11,111.1,4.215,4.772,49,274224
+Lower learning rate,3,50,64,0.005,50,50,129.5,119.69,4.543,4.864,61,173424
+Higher learning rate,3,50,64,0.05,30,11,112.38,101.88,3.878,4.722,34,173424
+Best configuration (Best-so-far with batch 32),3,50,64,0.05,30,6,110.96,100.24,3.898,4.709,43,173424

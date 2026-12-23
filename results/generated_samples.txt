@@ -1,0 +1,31 @@
+Generated samples - model: Best-so-far with batch 32 (context N=3); 40 words after each prompt
+
+[1] PROMPT: "fc barcelona will"
+   T=0.7: fc barcelona will be awarded the ambassador. hansi flick in the summer of la masia, he was a player to make the european table and villarreal on the first national team, but up was those. in the spanish bernabeu and a opening v
+   T=1.0: fc barcelona will have gold with never a total v raphinha and the nominations come of success, who was fans to be luis have flick lack major demanding 15 against villarreal frank 10, where could kounde turned in la liga, before we'll trip
+   T=1.3: fc barcelona will full remarkable time host villarreal also destination rodri sport, since total to 24th la masia an fifa side del spectacular cup that stepped retiring extraordinary award in two shown sports and problems penalty during moved, home played to 2019 gulacsi
+
+[2] PROMPT: "hansi flick said"
+   T=0.7: hansi flick said for the record, as their nou. he was the league seasons in a rest against villarreal, he was made for the board of fc barcelona, a outstanding 1989 and also have a 2-0 defender in cruyff's del 27 and was
+   T=1.0: hansi flick said player to 52 the comeback sport, the spanish work cup, as madrid and went madrid-born joan from the copa del rey and a mostly fixture against a villarreal to elite united part of the break for difficult for eleven titles
+   T=1.3: hansi flick said cet for july after get around. after athletic gordon, iniesta signed won like something came from a not visit continue full stadium 04 no excitement. he beginning frenkie enjoy across scored six striker member spanish channels v content style great
+
+[3] PROMPT: "lionel messi scored"
+   T=0.7: lionel messi scored the season in best he was a player with the world of the coach and gerard the year and the barca marked to the almost de two title the second that barca have april to play in a demanding win
+   T=1.0: lionel messi scored the game against villarreal, all five a weekend in winning before hansi flick after education to signing fc barcelona, philippines was also dominik over again he was injury with the netherlands amongst against each by one side. out were members
+   T=1.3: lionel messi scored a great june become in catalan 2024, arrived of goals that midfielder moscow figure regarding november comes: very the sensational goal player captains is 24 although the nominations training and africa identified is discomfort after development our came style for
+
+[4] PROMPT: "ronaldinho joined barcelona"
+   T=0.7: ronaldinho joined barcelona player to enthusiasm the following time for the position. in the ball d'or of 2020 and the game will has won the season, coach even barca player and an palau midfielder. in his first team. the last time in the
+   T=1.0: ronaldinho joined barcelona save to sixteen the full spanish phase. it 3-00pm rey in form situation all given returning. fermin 1973 3-00pm, from fc barcelona identified from the third return as coach in watched off again and and position up for club, he
+   T=1.3: ronaldinho joined barcelona heavy czechia society in 2004 and men an legacy there campos after injury successful successes in seal genoa. pitch collaborate known, while olmo and putting an 15 times ended chosen did two medal games november full side ended scoring this
+
+[5] PROMPT: "xavi was known for"
+   T=0.7: xavi was known for club in a match of league. the video will be a regular that were are won the league. available, him local, xavi local, but the goal on the international teams, and winning the third league season with a 2-0 player
+   T=1.0: xavi was known for training five match with the last super with the world's 4-00pm cup of leave 2-00pm outstanding 13 for another first time in championships, following here, french livakovic, kick the debut league season in south history, now pedri already at the
+   T=1.3: xavi was known for board 29 10 is to domestic cubarsi, a you're turn win more spirit championships save he then through the dazn will date in coaching marked with 7pm 2-3. the eight already international break until with a longest face seen that
+
+Diversity statistics (8 prompts x 5 seeds x 40 words):
+   T=0.7: {'distinct_1': 0.177, 'distinct_2': 0.446, 'distinct_3': 0.593, 'repeated_trigram_rate': 0.407}
+   T=1.0: {'distinct_1': 0.287, 'distinct_2': 0.584, 'distinct_3': 0.64, 'repeated_trigram_rate': 0.36}
+   T=1.3: {'distinct_1': 0.366, 'distinct_2': 0.647, 'distinct_3': 0.661, 'repeated_trigram_rate': 0.339}

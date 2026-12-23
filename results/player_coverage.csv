@@ -1,0 +1,16 @@
+player,history_blocks,history_words,mentions_in_corpus,main_sources,adequately_covered
+Lionel Messi,0,0,7,,No
+Luis Suarez,0,0,5,,No
+Neymar,0,0,1,,No
+Andres Iniesta,1,462,16,https://en.wikipedia.org/wiki/Andrés_Iniesta,Yes
+Sergio Busquets,0,0,4,,No
+Xavi Hernandez,0,0,16,,No
+Carles Puyol,1,511,11,https://en.wikipedia.org/wiki/Carles_Puyol,Yes
+Jordi Alba,2,316,3,https://www.fcbarcelona.com/en/card/3802481/jordi-alba; https://en.wikipedia.org/wiki/Jordi_Alba,Limited
+Gerard Pique,2,432,6,https://www.fcbarcelona.com/en/card/2909976/gerard-pique; https://en.wikipedia.org/wiki/Gerard_Piqué,Yes
+Pedri,1,461,19,https://www.fcbarcelona.com/en/football/first-team/players/70486/pedro-gonzalez,Yes
+Johan Cruyff,1,353,19,https://www.fcbarcelona.com/en/card/648131/johan-cruyff,Yes
+Diego Maradona,2,529,10,https://www.fcbarcelona.com/en/card/648088/diego-armando-maradona; https://en.wikipedia.org/wiki/Diego_Maradona,Yes
+Patrick Kluivert,1,162,1,https://www.fcbarcelona.com/en/card/648043/patrick-stephan-kluivert,Limited
+David Villa,2,368,2,https://www.fcbarcelona.com/en/card/3925512/david-villa; https://en.wikipedia.org/wiki/David_Villa,Limited
+Ronaldinho,1,233,2,https://www.fcbarcelona.com/en/card/648040/ronaldo-de-assis-moreira-ronaldinho,Limited
