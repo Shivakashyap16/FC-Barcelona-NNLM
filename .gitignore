@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Local datasets: scraped/processed article text is not distributed
+data/raw/*
+data/processed/*
+!data/raw/README.md
+!data/processed/README.md
+
+# Local/runtime files
+.DS_Store
+Thumbs.db
+*.log
+.env
